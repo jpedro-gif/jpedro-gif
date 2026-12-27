@@ -87,12 +87,15 @@ Software Engineering student interested in building software, exploring cybersec
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api?username=jpedro-gif&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&icon_color=BB9AF7"
-    alt="GitHub Stats">
-  <img height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jpedro-gif&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7"
-    alt="Most Used Languages">
+ 
+<img height="165"
+  src="https://github-stats-extended.vercel.app/api?username=jpedro-gif&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7&icon_color=BB9AF7"
+  alt="GitHub Stats">
+
+<img height="165"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=jpedro-gif&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7AA2F7"
+  alt="Most Used Languages">
+
 </p>
 
 ## 🔥 GitHub Streak
@@ -106,7 +109,9 @@ Software Engineering student interested in building software, exploring cybersec
 
 <p align="center">
   <img width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=jpedro-gif&bg_color=0D1117&color=7AA2F7&line=BB9AF7&point=7DCFFF&area=true&hide_border=true"
+    src="
+https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jpedro-gif&bg_color=0D1117&color=7AA2F7&line=BB9AF7&point=7DCFFF&area=true&hide_border=true
+"
     alt="GitHub Activity Graph">
 </p>
 
