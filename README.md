@@ -4,7 +4,7 @@
 <!-- ====================================== -->
 
 <p align="center">
-  <img src="assets/cyberpunk-city.gif" width="100%" alt="Cyberpunk City">
+  <img src="assets/vaporwave-aesthetic.gif" width="100%" alt="Vaporwave Pixel Art City">
 </p>
 
 <h1 align="center">WELCOME TO MY PROFILE!</h1>
