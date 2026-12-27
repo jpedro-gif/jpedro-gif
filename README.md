@@ -22,11 +22,7 @@
 Software Engineering student interested in building software, exploring cybersecurity and developing practical solutions.
 
 </td>
-<td width="220" align="center">
 
-<img src="assets/wrench.gif" width="200" alt="Cyberpunk hacker character">
-
-</td>
 </tr>
 </table>
 
