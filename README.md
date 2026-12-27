@@ -110,7 +110,7 @@ Software Engineering student interested in building software, exploring cybersec
 <p align="center">
   <img width="100%"
     src="
-https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jpedro-gif&bg_color=0D1117&color=7AA2F7&line=BB9AF7&point=7DCFFF&area=true&hide_border=true
+![GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jpedro-gif&bg_color=0D1117&color=7AA2F7&line=BB9AF7&point=7DCFFF&area=true&hide_border=true)
 "
     alt="GitHub Activity Graph">
 </p>
